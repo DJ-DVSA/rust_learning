@@ -106,6 +106,8 @@ fn main() {
 
     println!("Dataframe column count: {}", df.column_count());
 
+    println!("Dataframe column names: {:?}", df.column_names());
+
     println!("{}", std::any::type_name_of_val(&df));
 
     // match df {

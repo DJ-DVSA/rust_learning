@@ -14,7 +14,7 @@ pub mod dataframe_build { // public module named dataframe
     // Implement methods for ColumnType
     impl ColumnType {
         // Method to get the length of the column (number of elements) 
-        fn len(&self) -> usize { // need a give a reference to stop method consuming the column it belongs to
+        pub fn len(&self) -> usize { // need a give a reference to stop method consuming the column it belongs to
             match self { // match used against different enum types
                 ColumnType::Integers(values) => values.len(),
                 ColumnType::Floats(values) => values.len(),
